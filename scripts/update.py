@@ -42,7 +42,8 @@ def ec_rows(soup):
             k=float(m[1].replace(',','.'))*10
             if 100<=k<=6000: yield kind[0],age.title()+' '+recipe.replace(' (bio)',' bio')+kind[1],k
 
-ME=re.compile(r'(?:metaboli[sz]eerbare energie|metaboli[sz]able energy|metabolizable energy|metabolische energie)\s*[:=–-]?\s*(\d{1,2}(?:[., ]\d{3})|\d{3,4})(?:[,.]\d+)?\s*kcal\s*/\s*kg\b',re.I)
+ME=re.compile(r'(?:metaboli[sz]eerbare energie|metaboli[sz]able energy|metabolische energie)\s*(?:is|value)?\s*[:=–-]?\s*(\d{1,2}(?:[., ]\d{3})|\d{3,4})(?:[,.]\d+)?\s*kcal\s*/\s*kg\b',re.I)
+JARCO=re.compile(r'\bEnergiewaarde\s*:?\s*(\d{1,2}(?:[., ]\d{3})|\d{3,4})\s*kcal\s*/\s*kg\b',re.I)
 FARM=re.compile(r'\bEnergie\s*:\s*(\d{3,4})\s*kcal\s*/\s*kg\b',re.I)
 
 def read_energy(soup,pattern):
@@ -105,12 +106,17 @@ def main():
         except Exception as e: report.append('YDOLO: controle mislukt: '+str(e)[:160])
     for p in products:
         if p['b'] in ('Edgard & Cooper','YDOLO'): continue
-        if p.get('source') and p['source']!='Fabrikant':
+        if p.get('source') and not p['source'].startswith('Fabrikant'):
             report.append(p['b']+' – '+p['n']+': externe bron; etiketcontrole nodig, oude waarde behouden.')
             continue
         try:
             soup=fetch(p['u']); k=read_energy(soup,ME); explicit=k is not None
             if k is None and p['b']=='Farm Food': k=read_energy(soup,FARM)
+            if k is None and p['b']=='Jarco': k=read_energy(soup,JARCO)
+            if p['b']=='Calibra' and p.get('source','').startswith('Fabrikant (Britse'):
+                if k is not None and k!=p['k']:
+                    report.append(p['b']+' – '+p['n']+': Britse bron meldt '+str(k)+' kcal/kg; NL-etiketcontrole nodig, oude waarde behouden.')
+                    continue
             if k is None and p['b'] in ('Purina Pro Plan','Eukanuba','VITALstyle','Wellness CORE','Pedigree'):
                 raw=soup.get_text(' ',strip=True)
                 patterns={
