@@ -75,11 +75,57 @@ def main():
         for key in sorted(missing): report.append('Niet meer eenduidig in tabel: Edgard & Cooper – '+existing[key]['n']+'; oude vermelding behouden.')
         success+=1
     except Exception as e: report.append('Edgard & Cooper: controle mislukt: '+str(e)[:160])
+    ydolo=[p for p in products if p['b']=='YDOLO']
+    if ydolo:
+        try:
+            soup=fetch(ydolo[0]['u']); found={}; mode=None
+            for heading in soup.find_all(['h2','h3']):
+                label=norm(heading.get_text(' ',strip=True))
+                if heading.name=='h2':
+                    if 'ontdek onze recepten' in label: mode='semi'
+                    elif 'ontdek ons natvoer' in label: mode='wet'
+                    else: mode=None
+                    continue
+                if not mode or not label.startswith('ydolo healthy pure '): continue
+                recipe=label.removeprefix('ydolo healthy pure ')
+                slug={'wild fish':'fish','duck':'duck','iberico':'iberico','chicken':'chicken'}.get(recipe)
+                if not slug: continue
+                parts=[]
+                for el in heading.next_elements:
+                    if getattr(el,'name',None) in ('h2','h3'): break
+                    if isinstance(el,str): parts.append(str(el))
+                vals={int(v) for v in re.findall(r'metaboliseerbare energie\s*[:=]?\s*(\d{3,4})\s*kcal\s*/\s*kg',' '.join(parts),re.I)}
+                if len(vals)==1: found.setdefault('ydolo-'+mode+'-'+slug,set()).update(vals)
+            for p in ydolo:
+                vals=found.get(p['id'],set())
+                if len(vals)==1:
+                    k=next(iter(vals))
+                    if 100<=k<=6500: apply(p,k); success+=1; continue
+                report.append('YDOLO – '+p['n']+' ('+p['t']+'): geen eenduidige receptwaarde; oude waarde behouden.')
+        except Exception as e: report.append('YDOLO: controle mislukt: '+str(e)[:160])
     for p in products:
-        if p['b']=='Edgard & Cooper': continue
+        if p['b'] in ('Edgard & Cooper','YDOLO'): continue
+        if p.get('source') and p['source']!='Fabrikant':
+            report.append(p['b']+' – '+p['n']+': externe bron; etiketcontrole nodig, oude waarde behouden.')
+            continue
         try:
             soup=fetch(p['u']); k=read_energy(soup,ME); explicit=k is not None
             if k is None and p['b']=='Farm Food': k=read_energy(soup,FARM)
+            if k is None and p['b'] in ('Purina Pro Plan','Eukanuba','VITALstyle','Wellness CORE','Pedigree'):
+                raw=soup.get_text(' ',strip=True)
+                patterns={
+                    'Purina Pro Plan':r'metaboliseerbare energie\s*(?:\([^)]{0,100}\))?\s*:\s*(\d{3,4})\s*kcal\s*/\s*kg',
+                    'Eukanuba':r'metaboliseerbare energie\s*(?:\([^)]{0,100}\))?\s*:\s*(\d{3,4})\s*kcal\s*/\s*kg',
+                    'VITALstyle':r'energiegehalte\s*\(metaboliseerbare energie\)\s*:?\s*(\d{1,2}(?:[. ]\d{3})|\d{2,4})\s*kcal\s*/\s*(kg|100\s*(?:gram|g))\b',
+                    'Wellness CORE':r'caloriegehalte\s*(?:\(berekend\))?\s*:\s*(\d{3,4})\s*kcal\s*/\s*kg',
+                    'Pedigree':r'100\s*g\s*zakje\s*=\s*(\d{2,3})\s*kcal'
+                }
+                vals=set()
+                for m in re.finditer(patterns[p['b']],raw,re.I):
+                    value=int(re.sub(r'\D','',m[1]))
+                    if p['b']=='Pedigree' or (p['b']=='VITALstyle' and m[2].startswith('100')): value*=10
+                    vals.add(value)
+                if len(vals)==1 and 100<=next(iter(vals))<=6500: k=next(iter(vals)); explicit=p['b']!='Pedigree'
             if k is None: raise ValueError('Geen eenduidige energie in kcal/kg gevonden')
             apply(p,k,explicit); success+=1
         except Exception as e: report.append(f"{p['b']} – {p['n']}: oude waarde behouden ({str(e)[:120]}).")
@@ -91,7 +137,7 @@ def main():
         if unknown: report.append('Andere Farm Food productlinks gevonden (mogelijk snacks/aanvullend voer; handmatige controle): '+', '.join(unknown)[:3000])
     except Exception as e: report.append('Farm Food assortiment: controle mislukt: '+str(e)[:120])
     report.insert(0,f'{success} broncontroles met herkenbare energiedata; overige waarden behouden. Nieuwe producten buiten de Edgard & Cooper tabel vereisen beoordeling.')
-    data.update(checked=now,report=report); tmp=PATH.with_suffix('.tmp'); tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n'); tmp.replace(PATH)
+    data.update(checked=now,report=report,successful_checks=success); tmp=PATH.with_suffix('.tmp'); tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n'); tmp.replace(PATH)
     print(report[0])
 
 if __name__=='__main__': main()
