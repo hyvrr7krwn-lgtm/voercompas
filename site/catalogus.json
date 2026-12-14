@@ -866,6 +866,416 @@
       "v": false,
       "source": "Fabrikant",
       "checked": "2026-12-14T15:00:34.964148+00:00"
+    },
+    {
+      "id": "orijen-original",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Original",
+      "k": 3860,
+      "u": "https://emea.orijenpetfoods.com/en/dogs/dog-food/eu-ori-ns-ori-original.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "orijen-sixfish",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Six Fish",
+      "k": 3880,
+      "u": "https://emea.orijenpetfoods.com/en/dogs/dog-food/eu-ori-ns-ori-sixfish.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "orijen-fittrim",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Fit & Trim",
+      "k": 3530,
+      "u": "https://emea.orijenpetfoods.com/en/dogs/dog-food/eu-ori-ns-ori-fittrim.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "orijen-senior",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Senior",
+      "k": 3710,
+      "u": "https://emea.orijenpetfoods.com/en/dogs/dog-food/eu-ori-ns-ori-senior.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "orijen-tundra",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Tundra",
+      "k": 3860,
+      "u": "https://emea.orijenpetfoods.com/en/dogs/dog-food/eu-ori-ns-ori-tundra.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "orijen-small",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Small Breed",
+      "k": 3900,
+      "u": "https://emea.orijenpetfoods.com/en/dogs/dog-food/eu-ori-ns-ori-small-breed.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "orijen-small-marine",
+      "b": "Orijen",
+      "t": "Brokken",
+      "n": "Small Breed Marine Fish",
+      "k": 3710,
+      "u": "https://emea.orijenpetfoods.com/nl-NL/dogs/dog-food/eu-ori-ns-ori-small-breed-marine-fish.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "acana-adult",
+      "b": "Acana",
+      "t": "Brokken",
+      "n": "Adult Dog Recipe",
+      "k": 3510,
+      "u": "https://emea.acana.com/en/dogs/dog-food/adult-dog-recipe/eu-aca-adult.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "acana-light",
+      "b": "Acana",
+      "t": "Brokken",
+      "n": "Light & Fit",
+      "k": 3070,
+      "u": "https://emea.acana.com/en/dogs/dog-food/eu-aca-light-fit.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "acana-pacifica",
+      "b": "Acana",
+      "t": "Brokken",
+      "n": "Pacifica",
+      "k": 3850,
+      "u": "https://emea.acana.com/en/dogs/dog-food/eu-aca-pacifica.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "acana-senior",
+      "b": "Acana",
+      "t": "Brokken",
+      "n": "Senior Recipe",
+      "k": 3325,
+      "u": "https://emea.acana.com/en/dogs/dog-food/eu-aca-senior.html",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "carnilove-active-salmon",
+      "b": "Carnilove",
+      "t": "Brokken",
+      "n": "Active Adult Salmon",
+      "k": 3700,
+      "u": "https://carnilove.com/en/products/active-dry-food-made-with-salmon-for-adult-dogs",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "carnilove-active-small",
+      "b": "Carnilove",
+      "t": "Brokken",
+      "n": "Active Small Adult Salmon & Turkey",
+      "k": 3910,
+      "u": "https://carnilove.com/en/products/active-dry-food-made-with-salmon-and-turkey-for-small-dogs",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "carnilove-active-large",
+      "b": "Carnilove",
+      "t": "Brokken",
+      "n": "Active Large Adult Salmon & Turkey",
+      "k": 3704,
+      "u": "https://carnilove.com/en/products/active-dry-food-made-with-salmon-and-turkey-for-large-dogs",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "carnilove-true-fish",
+      "b": "Carnilove",
+      "t": "Brokken",
+      "n": "True Fresh Fish & Turkey",
+      "k": 3611,
+      "u": "https://carnilove.com/en/products/true-fresh-fish-and-turkey-dry-dog-food",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "riverwood-horse",
+      "b": "Riverwood",
+      "t": "Brokken",
+      "n": "Adult Paard, Hert & Konijn",
+      "k": 3710,
+      "u": "https://www.riverwoodpetfood.com/products/paard-hert-met-konijn",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "riverwood-deer",
+      "b": "Riverwood",
+      "t": "Brokken",
+      "n": "Adult Hert & Lam met Konijn",
+      "k": 3700,
+      "u": "https://www.riverwoodpetfood.com/products/hert-lam-met-konijn",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "riverwood-fish",
+      "b": "Riverwood",
+      "t": "Brokken",
+      "n": "Adult Zalm & Witvis met Haring",
+      "k": 3780,
+      "u": "https://www.riverwoodpetfood.com/products/droogvoer-met-vis-brokken-zalm-witvis-met-haring-12kg",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "riverwood-trout",
+      "b": "Riverwood",
+      "t": "Brokken",
+      "n": "Adult Forel & Makreel met Haring",
+      "k": 3765,
+      "u": "https://www.riverwoodpetfood.com/products/forel-makreel-met-haring",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "jarco-large",
+      "b": "Jarco",
+      "t": "Brokken",
+      "n": "Natural Large Adult Kip",
+      "k": 3653,
+      "u": "https://jarco.nl/products/hondenbrokken-natural-large-adult-kip",
+      "v": false,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "jarco-medium-duck",
+      "b": "Jarco",
+      "t": "Brokken",
+      "n": "Natural Medium Adult Eend",
+      "k": 3653,
+      "u": "https://jarco.nl/products/hondenbrokken-natural-medium-adult-eend",
+      "v": false,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "jarco-high",
+      "b": "Jarco",
+      "t": "Brokken",
+      "n": "High Energy Kip",
+      "k": 4300,
+      "u": "https://jarco.nl/products/hondenbrokken-high-energy-kip",
+      "v": false,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "jarco-active",
+      "b": "Jarco",
+      "t": "Brokken",
+      "n": "Natural Active Kalkoen",
+      "k": 3900,
+      "u": "https://jarco.nl/products/hondenbrokken-natural-active-kalkoen",
+      "v": false,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "jarco-classic-duck",
+      "b": "Jarco",
+      "t": "Koudgeperste brokken",
+      "n": "Natural Classic Persbrok Adult Eend",
+      "k": 3700,
+      "u": "https://jarco.nl/products/hondenbrokken-natural-classic-persbrok-adult-eend",
+      "v": false,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "jarco-classic-chicken",
+      "b": "Jarco",
+      "t": "Koudgeperste brokken",
+      "n": "Natural Classic Persbrok Adult Kip",
+      "k": 3750,
+      "u": "https://jarco.nl/products/hondenbrokken-natural-classic-persbrok-adult-kip",
+      "v": false,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "jarco-vet-weight",
+      "b": "Jarco",
+      "t": "Brokken",
+      "n": "Veterinair Weight Reduction V.C.D.",
+      "k": 2700,
+      "u": "https://jarco.nl/products/hondenbrokken-veterinair-weight-reduction-v-c-d",
+      "v": true,
+      "source": "Fabrikant – energiewaarde; ME niet expliciet bevestigd"
+    },
+    {
+      "id": "profine-adult",
+      "b": "Profine",
+      "t": "Brokken",
+      "n": "Adult Chicken",
+      "k": 3800,
+      "u": "https://profinepetfood.com/en/products/profine-dog-dry-adult-chicken-12-kg",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "profine-small",
+      "b": "Profine",
+      "t": "Brokken",
+      "n": "Adult Small Breed Chicken",
+      "k": 3900,
+      "u": "https://profinepetfood.com/en/products/profine-dog-dry-adult-small-chicken-3-kg",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "profine-large",
+      "b": "Profine",
+      "t": "Brokken",
+      "n": "Adult Large Breed Chicken",
+      "k": 3700,
+      "u": "https://profinepetfood.com/en/products/profine-dog-dry-adult-large-chicken-12-kg",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "profine-energy",
+      "b": "Profine",
+      "t": "Brokken",
+      "n": "Energy Chicken",
+      "k": 4200,
+      "u": "https://profinepetfood.com/en/products/profine-dog-dry-energy-chicken-12-kg",
+      "v": false,
+      "source": "Fabrikant"
+    },
+    {
+      "id": "naturalfresh-chicken",
+      "b": "Natural Fresh Meat",
+      "t": "Brokken",
+      "n": "All Breeds Kip",
+      "k": 3580,
+      "u": "https://www.petsplace.nl/natural-fresh-meat-all-breeds-hondenvoer-m-8718026130350-pps",
+      "v": false,
+      "source": "Winkel – etiketgegevens; controleer verpakking"
+    },
+    {
+      "id": "naturalfresh-turkey",
+      "b": "Natural Fresh Meat",
+      "t": "Brokken",
+      "n": "All Breeds Kalkoen",
+      "k": 3580,
+      "u": "https://www.bol.com/nl/nl/f/natural-fresh-meat-all-breeds-kalkoen-hondenvoer-kg/9300000068804750/",
+      "v": false,
+      "source": "Winkel – etiketgegevens; controleer verpakking"
+    },
+    {
+      "id": "naturalfresh-duck",
+      "b": "Natural Fresh Meat",
+      "t": "Brokken",
+      "n": "All Breeds Eend",
+      "k": 3580,
+      "u": "https://www.bol.com/nl/nl/f/natural-fresh-meat-all-breeds-eend-hondenvoer-kg/9300000122418742/",
+      "v": false,
+      "source": "Winkel – etiketgegevens; controleer verpakking"
+    },
+    {
+      "id": "optilife-light-mini",
+      "b": "Opti Life",
+      "t": "Brokken",
+      "n": "Adult Light Mini Kip & Rijst",
+      "k": 3750,
+      "u": "https://www.medpets.nl/versele-laga-opti-life-adult-light-mini",
+      "v": false,
+      "source": "Winkel – etiketgegevens; controleer verpakking"
+    },
+    {
+      "id": "optilife-digest-mini",
+      "b": "Opti Life",
+      "t": "Brokken",
+      "n": "Adult Digestion Mini Lam & Rijst",
+      "k": 4050,
+      "u": "https://www.medpets.nl/versele-laga-opti-life-adult-digestion-mini",
+      "v": false,
+      "source": "Winkel – etiketgegevens; controleer verpakking"
+    },
+    {
+      "id": "optilife-adult-medium",
+      "b": "Opti Life",
+      "t": "Brokken",
+      "n": "Adult Medium Kip & Rijst (geschatte ME)",
+      "k": 3890,
+      "u": "https://voerkeur.nl/hondenvoer/droogvoer/opti-life-adult-medium/",
+      "v": false,
+      "source": "Onafhankelijke berekening (NRC); controleer het etiket"
+    },
+    {
+      "id": "optilife-digest-medium",
+      "b": "Opti Life",
+      "t": "Brokken",
+      "n": "Adult Digestion Medium & Maxi (geschatte ME)",
+      "k": 3700,
+      "u": "https://voerkeur.nl/hondenvoer/droogvoer/opti-life-adult-medium-maxi-digestion/",
+      "v": false,
+      "source": "Onafhankelijke berekening (NRC); controleer het etiket"
+    },
+    {
+      "id": "calibra-medium-chicken",
+      "b": "Calibra",
+      "t": "Brokken",
+      "n": "Dog Life Adult Medium Breed Chicken",
+      "k": 3980,
+      "u": "https://calibra.pet/collections/calibra-life-dog-food/products/calibra-dog-life-adult-medium-breed-chicken",
+      "v": false,
+      "source": "Fabrikant (Britse productpagina); controleer NL-etiket"
+    },
+    {
+      "id": "calibra-medium-lamb",
+      "b": "Calibra",
+      "t": "Brokken",
+      "n": "Dog Life Adult Medium Breed Lamb",
+      "k": 3820,
+      "u": "https://calibra.pet/collections/calibra-life-dog-food/products/calibra-dog-life-adult-medium-breed-lamb",
+      "v": false,
+      "source": "Fabrikant (Britse productpagina); controleer NL-etiket"
+    },
+    {
+      "id": "calibra-wet-chicken",
+      "b": "Calibra",
+      "t": "Natvoer",
+      "n": "Dog Life Adult Chicken & Rice – blik",
+      "k": 1045,
+      "u": "https://calibra.pet/collections/calibra-life-canned-dog-food/products/calibra-dog-life-can-adult-chicken-rice-6x400g",
+      "v": false,
+      "source": "Fabrikant (Britse productpagina); controleer NL-etiket"
+    },
+    {
+      "id": "calibra-pouch-chicken",
+      "b": "Calibra",
+      "t": "Natvoer",
+      "n": "Dog Life Adult Chicken – maaltijdzakje",
+      "k": 894,
+      "u": "https://www.calibra.pet/products/calibra-dog-life-pouch-adult-chicken-10x150g",
+      "v": false,
+      "source": "Fabrikant (Britse productpagina); controleer NL-etiket"
     }
   ],
   "report": [
