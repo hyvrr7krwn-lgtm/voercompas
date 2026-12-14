@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": null,
+  "checked": "2026-12-14T14:52:06.038945+00:00",
   "products": [
     {
       "id": "p0",
@@ -9,7 +9,8 @@
       "n": "Adult Kip",
       "k": 3710,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p1",
@@ -18,7 +19,8 @@
       "n": "Adult Lam",
       "k": 3710,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p2",
@@ -27,7 +29,8 @@
       "n": "Adult Zalm",
       "k": 3740,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p3",
@@ -36,7 +39,8 @@
       "n": "Adult Eend",
       "k": 3740,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p4",
@@ -45,7 +49,8 @@
       "n": "Adult Hert & Eend",
       "k": 3720,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p5",
@@ -54,7 +59,8 @@
       "n": "Adult Rund & Kip bio",
       "k": 3780,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p6",
@@ -63,7 +69,8 @@
       "n": "Senior Kip & Zalm",
       "k": 3490,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p7",
@@ -72,7 +79,8 @@
       "n": "Adult Rund – blik",
       "k": 1070,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p8",
@@ -81,7 +89,8 @@
       "n": "Adult Wild & Eend – blik",
       "k": 1060,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p9",
@@ -90,7 +99,8 @@
       "n": "Adult Lam & Rund – blik",
       "k": 1030,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p10",
@@ -99,7 +109,8 @@
       "n": "Adult Kip & Kalkoen – blik",
       "k": 1030,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p11",
@@ -108,7 +119,8 @@
       "n": "Adult Zalm & Kalkoen – blik",
       "k": 1030,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p12",
@@ -117,7 +129,8 @@
       "n": "Adult Kip & Kalkoen – kuipje",
       "k": 850,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p13",
@@ -126,7 +139,8 @@
       "n": "Adult Wild & Eend – kuipje",
       "k": 850,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p14",
@@ -135,7 +149,8 @@
       "n": "Adult Rund & Eend – kuipje",
       "k": 850,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p15",
@@ -144,7 +159,8 @@
       "n": "Senior Kip & Zalm – blik",
       "k": 970,
       "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p16",
@@ -153,7 +169,8 @@
       "n": "Mini Adult",
       "k": 3916,
       "u": "https://www.royalcanin.com/nl/dogs/products/retail-products/mini-adult-3001",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p17",
@@ -162,7 +179,8 @@
       "n": "Maxi Adult",
       "k": 3937,
       "u": "https://www.royalcanin.com/nl/dogs/products/retail-products/maxi-adult-3007",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p18",
@@ -171,7 +189,8 @@
       "n": "Mini Adult – brokjes in saus",
       "k": 867,
       "u": "https://www.royalcanin.com/nl/dogs/products/retail-products/mini-adult---morsels-in-gravy-1096",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p19",
@@ -180,7 +199,8 @@
       "n": "Veterinary Satiety Weight Management",
       "k": 2668,
       "u": "https://www.royalcanin.com/nl/dogs/products/vet-products/satiety-weight-management-3948",
-      "v": true
+      "v": true,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p20",
@@ -189,7 +209,8 @@
       "n": "Veterinary Satiety Weight Management paté",
       "k": 579,
       "u": "https://www.royalcanin.com/nl/dogs/products/vet-products/satiety-weight-management-4250",
-      "v": true
+      "v": true,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p21",
@@ -315,7 +336,8 @@
       "n": "HE Classic (koudgeperst)",
       "k": 4145,
       "u": "https://www.farmfood.nl/product/farm-food-he-classic/",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p35",
@@ -324,7 +346,8 @@
       "n": "HE Schotse Zalmolie (koudgeperst)",
       "k": 4145,
       "u": "https://www.farmfood.nl/product/farm-food-he-met-schotse-zalmolie/",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p36",
@@ -333,7 +356,8 @@
       "n": "HE Schaap (koudgeperst)",
       "k": 4145,
       "u": "https://www.farmfood.nl/product/farm-food-he-schaap/",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p37",
@@ -342,7 +366,8 @@
       "n": "HE Glutenvrij (koudgeperst)",
       "k": 4145,
       "u": "https://www.farmfood.nl/product/farm-food-he-glutenvrij/",
-      "v": false
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     },
     {
       "id": "p38",
@@ -388,7 +413,204 @@
       "k": 2061,
       "u": "https://www.farmfood.nl/product/farm-food-pens-hart-compleet-diepvries/",
       "v": false
+    },
+    {
+      "id": "ec-e77d37095f241b92",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Kalkoen & Kip bio",
+      "k": 3640.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-fab4de7c7f5a969c",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Wortel & Courgette",
+      "k": 3550.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-23cd89699f14e088",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Rode biet & Pompoen",
+      "k": 3550.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-3febc75f9bcfbe74",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Biologische kip & vis – kuipje",
+      "k": 870.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-6de5aadc7040bbe3",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Biologische kalkoen – kuipje",
+      "k": 870.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-2edb4dc5886467a1",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Biologische vis – kuipje",
+      "k": 870.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-38429e99a4c19dae",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Lam & rund – kuipje",
+      "k": 850.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-108fbb04e28d9710",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Zalm & kalkoen – kuipje",
+      "k": 850.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-41aedb9fb3e767d9",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Biologisch rund – kuipje",
+      "k": 850.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-6423e9cc9121c740",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Senior Kip & zalm – kuipje",
+      "k": 850.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-d04b47f7b19c9e11",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Kip – maaltijdzakje",
+      "k": 890.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-a26f00ff80e19c3e",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Zalm & kip – maaltijdzakje",
+      "k": 890.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-9cf18c0ecb298caf",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Wild zwijn & eend – maaltijdzakje",
+      "k": 890.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-27dbc43110d716cb",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Lam & kip – maaltijdzakje",
+      "k": 890.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-7d4f6e365c2d0d7c",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Eend – maaltijdzakje",
+      "k": 890.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
+    },
+    {
+      "id": "ec-794f73c368693bb1",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Senior Kip – maaltijdzakje",
+      "k": 870.0,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false,
+      "checked": "2026-12-14T14:52:06.038945+00:00"
     }
   ],
-  "report": []
+  "report": [
+    "10 broncontroles met herkenbare energiedata; overige waarden behouden. Nieuwe producten buiten de Edgard & Cooper tabel vereisen beoordeling.",
+    "Nieuw Edgard & Cooper – Adult Kalkoen & Kip bio; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Wortel & Courgette; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Rode biet & Pompoen; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Biologische kip & vis – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Biologische kalkoen – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Biologische vis – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Lam & rund – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Zalm & kalkoen – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Biologisch rund – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Senior Kip & zalm – kuipje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Kip – maaltijdzakje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Zalm & kip – maaltijdzakje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Wild zwijn & eend – maaltijdzakje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Lam & kip – maaltijdzakje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Adult Eend – maaltijdzakje; controleer op het etiket of dit volledig diervoeder is.",
+    "Nieuw Edgard & Cooper – Senior Kip – maaltijdzakje; controleer op het etiket of dit volledig diervoeder is.",
+    "Hill’s – Science Plan Perfect Weight Medium Adult Kip: oude waarde behouden (403 Client Error: Forbidden for url: https://www.hillspet.nl/robots.txt).",
+    "Hill’s – Science Plan Mature Adult 7+ Medium Kip: oude waarde behouden (403 Client Error: Forbidden for url: https://www.hillspet.nl/robots.txt).",
+    "Hill’s – Science Plan Perfect Digestion Medium Adult Kip: oude waarde behouden (403 Client Error: Forbidden for url: https://www.hillspet.nl/robots.txt).",
+    "Hill’s – Prescription Diet r/d Kip: oude waarde behouden (403 Client Error: Forbidden for url: https://www.hillspet.nl/robots.txt).",
+    "Prins – ProCare Standard Fit: oude waarde behouden (403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt).",
+    "Prins – ProCare Light Low Calorie: oude waarde behouden (403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt).",
+    "Prins – ProCare Super Active: oude waarde behouden (403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt).",
+    "Prins – ProCare Veggie: oude waarde behouden (403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt).",
+    "Prins – ProCare Pressed Veterinary Diet Weight Reduction & Diabetic: oude waarde behouden (403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt).",
+    "Renske – Kip graanvrij – 100 g: oude waarde behouden (404 Client Error: Not Found for url: https://www.renske.com/nl/producten/hondenvoer/vers-gestoomde-maaltijden/kip-graanv).",
+    "Renske – Kip – 395 g: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Renske – Biologisch Rund – 300 g: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Renske – Biologisch Rund – 500 g: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Farm Food – Fresh Menu Rundvlees Compleet: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Farm Food – Fresh Menu Pens & Hart Compleet: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Farm Food – Fresh Menu Schaap Compleet: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Farm Food – Fresh Rundvlees Compleet: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Farm Food – Fresh Pens & Hart Compleet: oude waarde behouden (Geen eenduidige energie in kcal/kg gevonden).",
+    "Andere Farm Food productlinks gevonden (mogelijk snacks/aanvullend voer; handmatige controle): https://www.farmfood.nl/product/farm-food-dental-munchie-heart-rice, https://www.farmfood.nl/product/farm-food-dental-munchie-sunflower-oil-rice, https://www.farmfood.nl/product/farm-food-dental-munchie-tripe-rice, https://www.farmfood.nl/product/farm-food-dental-twist, https://www.farmfood.nl/product/farm-food-easy-antlers, https://www.farmfood.nl/product/farm-food-freezies-beef-liver, https://www.farmfood.nl/product/farm-food-freezies-salmon, https://www.farmfood.nl/product/farm-food-freezies-turkey, https://www.farmfood.nl/product/farm-food-no-1, https://www.farmfood.nl/product/farm-food-original-antlers, https://www.farmfood.nl/product/farm-food-pens-enkelvoudig-diepvries, https://www.farmfood.nl/product/farm-food-rawhide-dental-bone, https://www.farmfood.nl/product/farm-food-rawhide-dental-braided-donut, https://www.farmfood.nl/product/farm-food-rawhide-dental-braided-stick, https://www.farmfood.nl/product/farm-food-rawhide-dental-chips, https://www.farmfood.nl/product/farm-food-rawhide-dental-donut, https://www.farmfood.nl/product/farm-food-rawhide-dental-impressed, https://www.farmfood.nl/product/farm-food-rawhide-dental-roll, https://www.farmfood.nl/product/farm-food-trainers"
+  ]
 }
