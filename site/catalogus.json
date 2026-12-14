@@ -1,0 +1,394 @@
+{
+  "schema": 1,
+  "checked": null,
+  "products": [
+    {
+      "id": "p0",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Kip",
+      "k": 3710,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p1",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Lam",
+      "k": 3710,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p2",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Zalm",
+      "k": 3740,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p3",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Eend",
+      "k": 3740,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p4",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Hert & Eend",
+      "k": 3720,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p5",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Adult Rund & Kip bio",
+      "k": 3780,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p6",
+      "b": "Edgard & Cooper",
+      "t": "Brokken",
+      "n": "Senior Kip & Zalm",
+      "k": 3490,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p7",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Rund – blik",
+      "k": 1070,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p8",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Wild & Eend – blik",
+      "k": 1060,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p9",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Lam & Rund – blik",
+      "k": 1030,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p10",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Kip & Kalkoen – blik",
+      "k": 1030,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p11",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Zalm & Kalkoen – blik",
+      "k": 1030,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p12",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Kip & Kalkoen – kuipje",
+      "k": 850,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p13",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Wild & Eend – kuipje",
+      "k": 850,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p14",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Adult Rund & Eend – kuipje",
+      "k": 850,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p15",
+      "b": "Edgard & Cooper",
+      "t": "Natvoer",
+      "n": "Senior Kip & Zalm – blik",
+      "k": 970,
+      "u": "https://faq.edgardcooper.com/nl/articles/9072517-calorieen-in-het-hondenvoer-van-edgard-cooper",
+      "v": false
+    },
+    {
+      "id": "p16",
+      "b": "Royal Canin",
+      "t": "Brokken",
+      "n": "Mini Adult",
+      "k": 3916,
+      "u": "https://www.royalcanin.com/nl/dogs/products/retail-products/mini-adult-3001",
+      "v": false
+    },
+    {
+      "id": "p17",
+      "b": "Royal Canin",
+      "t": "Brokken",
+      "n": "Maxi Adult",
+      "k": 3937,
+      "u": "https://www.royalcanin.com/nl/dogs/products/retail-products/maxi-adult-3007",
+      "v": false
+    },
+    {
+      "id": "p18",
+      "b": "Royal Canin",
+      "t": "Natvoer",
+      "n": "Mini Adult – brokjes in saus",
+      "k": 867,
+      "u": "https://www.royalcanin.com/nl/dogs/products/retail-products/mini-adult---morsels-in-gravy-1096",
+      "v": false
+    },
+    {
+      "id": "p19",
+      "b": "Royal Canin",
+      "t": "Brokken",
+      "n": "Veterinary Satiety Weight Management",
+      "k": 2668,
+      "u": "https://www.royalcanin.com/nl/dogs/products/vet-products/satiety-weight-management-3948",
+      "v": true
+    },
+    {
+      "id": "p20",
+      "b": "Royal Canin",
+      "t": "Natvoer",
+      "n": "Veterinary Satiety Weight Management paté",
+      "k": 579,
+      "u": "https://www.royalcanin.com/nl/dogs/products/vet-products/satiety-weight-management-4250",
+      "v": true
+    },
+    {
+      "id": "p21",
+      "b": "Hill’s",
+      "t": "Brokken",
+      "n": "Science Plan Perfect Weight Medium Adult Kip",
+      "k": 3166,
+      "u": "https://www.hillspet.nl/dog-food/science-plan-adult-perfect-weight-medium-chicken-dry",
+      "v": false
+    },
+    {
+      "id": "p22",
+      "b": "Hill’s",
+      "t": "Brokken",
+      "n": "Science Plan Mature Adult 7+ Medium Kip",
+      "k": 3638,
+      "u": "https://www.hillspet.nl/dog-food/science-plan-mature-adult-7-medium-chicken-dry",
+      "v": false
+    },
+    {
+      "id": "p23",
+      "b": "Hill’s",
+      "t": "Brokken",
+      "n": "Science Plan Perfect Digestion Medium Adult Kip",
+      "k": 3524,
+      "u": "https://www.hillspet.nl/dog-food/science-plan-adult-perfect-digestion-medium-dry",
+      "v": false
+    },
+    {
+      "id": "p24",
+      "b": "Hill’s",
+      "t": "Brokken",
+      "n": "Prescription Diet r/d Kip",
+      "k": 3118,
+      "u": "https://www.hillspet.nl/dog-food/prescription-diet-rd-weight-management-dry",
+      "v": true
+    },
+    {
+      "id": "p25",
+      "b": "Prins",
+      "t": "Brokken",
+      "n": "ProCare Standard Fit",
+      "k": 3537,
+      "u": "https://www.prinspetfoods.nl/nl_NL/hondenvoer/procare/standard-fit-20kg",
+      "v": false
+    },
+    {
+      "id": "p26",
+      "b": "Prins",
+      "t": "Brokken",
+      "n": "ProCare Light Low Calorie",
+      "k": 2927,
+      "u": "https://www.prinspetfoods.nl/nl_NL/hondenvoer/procare/light-low-calorie-3kg",
+      "v": false
+    },
+    {
+      "id": "p27",
+      "b": "Prins",
+      "t": "Brokken",
+      "n": "ProCare Super Active",
+      "k": 3804,
+      "u": "https://www.prinspetfoods.nl/nl_NL/hondenvoer/procare/super-active-20kg",
+      "v": false
+    },
+    {
+      "id": "p28",
+      "b": "Prins",
+      "t": "Brokken",
+      "n": "ProCare Veggie",
+      "k": 3591,
+      "u": "https://www.prinspetfoods.nl/nl_NL/hondenvoer/procare/veggie-12kg",
+      "v": false
+    },
+    {
+      "id": "p29",
+      "b": "Prins",
+      "t": "Brokken",
+      "n": "ProCare Pressed Veterinary Diet Weight Reduction & Diabetic",
+      "k": 2706,
+      "u": "https://www.prinspetfoods.nl/nl_NL/hondenvoer/diet-pressed/weight-reduction-diabetic-12kg",
+      "v": true
+    },
+    {
+      "id": "p30",
+      "b": "Renske",
+      "t": "Gestoomd",
+      "n": "Kip graanvrij – 100 g",
+      "k": 1032,
+      "u": "https://www.renske.com/nl/producten/hondenvoer/vers-gestoomde-maaltijden/kip-graanvrij-100g",
+      "v": false
+    },
+    {
+      "id": "p31",
+      "b": "Renske",
+      "t": "Gestoomd",
+      "n": "Kip – 395 g",
+      "k": 1735,
+      "u": "https://www.renske.com/nl/producten/hondenvoer/vers-gestoomde-maaltijden/kip-395g",
+      "v": false
+    },
+    {
+      "id": "p32",
+      "b": "Renske",
+      "t": "Gestoomd",
+      "n": "Biologisch Rund – 300 g",
+      "k": 895,
+      "u": "https://www.renske.com/nl/producten/hondenvoer/renske-biologische-hondenvoeding/vers-gestoomde-rund-300g",
+      "v": false
+    },
+    {
+      "id": "p33",
+      "b": "Renske",
+      "t": "Gestoomd",
+      "n": "Biologisch Rund – 500 g",
+      "k": 1313,
+      "u": "https://www.renske.com/nl/producten/hondenvoer/renske-biologische-hondenvoeding/vers-gestoomde-rund-500g",
+      "v": false
+    },
+    {
+      "id": "p34",
+      "b": "Farm Food",
+      "t": "Brokken",
+      "n": "HE Classic (koudgeperst)",
+      "k": 4145,
+      "u": "https://www.farmfood.nl/product/farm-food-he-classic/",
+      "v": false
+    },
+    {
+      "id": "p35",
+      "b": "Farm Food",
+      "t": "Brokken",
+      "n": "HE Schotse Zalmolie (koudgeperst)",
+      "k": 4145,
+      "u": "https://www.farmfood.nl/product/farm-food-he-met-schotse-zalmolie/",
+      "v": false
+    },
+    {
+      "id": "p36",
+      "b": "Farm Food",
+      "t": "Brokken",
+      "n": "HE Schaap (koudgeperst)",
+      "k": 4145,
+      "u": "https://www.farmfood.nl/product/farm-food-he-schaap/",
+      "v": false
+    },
+    {
+      "id": "p37",
+      "b": "Farm Food",
+      "t": "Brokken",
+      "n": "HE Glutenvrij (koudgeperst)",
+      "k": 4145,
+      "u": "https://www.farmfood.nl/product/farm-food-he-glutenvrij/",
+      "v": false
+    },
+    {
+      "id": "p38",
+      "b": "Farm Food",
+      "t": "Gestoomd",
+      "n": "Fresh Menu Rundvlees Compleet",
+      "k": 1500,
+      "u": "https://www.farmfood.nl/product/farm-food-rundvlees-compleet-zacht-gestoomd/",
+      "v": false
+    },
+    {
+      "id": "p39",
+      "b": "Farm Food",
+      "t": "Gestoomd",
+      "n": "Fresh Menu Pens & Hart Compleet",
+      "k": 1495,
+      "u": "https://www.farmfood.nl/product/farm-food-pens-hart-compleet-zacht-gestoomd/",
+      "v": false
+    },
+    {
+      "id": "p40",
+      "b": "Farm Food",
+      "t": "Gestoomd",
+      "n": "Fresh Menu Schaap Compleet",
+      "k": 1311,
+      "u": "https://www.farmfood.nl/product/farm-food-fresh-menu-schaap-zacht-gestoomd/",
+      "v": false
+    },
+    {
+      "id": "p41",
+      "b": "Farm Food",
+      "t": "Vers vlees (diepvries)",
+      "n": "Fresh Rundvlees Compleet",
+      "k": 2330,
+      "u": "https://www.farmfood.nl/product/farm-food-rundvlees-compleet-diepvries/",
+      "v": false
+    },
+    {
+      "id": "p42",
+      "b": "Farm Food",
+      "t": "Vers vlees (diepvries)",
+      "n": "Fresh Pens & Hart Compleet",
+      "k": 2061,
+      "u": "https://www.farmfood.nl/product/farm-food-pens-hart-compleet-diepvries/",
+      "v": false
+    }
+  ],
+  "report": []
+}

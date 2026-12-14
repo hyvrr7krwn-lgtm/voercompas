@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "VoerKompas – hondenvoer calculator",
+  "short_name": "VoerKompas",
+  "description": "Bereken de dagelijkse voerportie voor jouw hond.",
+  "lang": "nl-NL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f2",
+  "theme_color": "#236c55",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
