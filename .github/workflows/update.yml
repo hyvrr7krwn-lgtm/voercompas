@@ -38,9 +38,8 @@ jobs:
             git commit -m 'Automatische cataloguscontrole'
             git push
           fi
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
+      - name: Configure existing GitHub Pages site
+        uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
