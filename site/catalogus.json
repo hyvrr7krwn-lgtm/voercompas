@@ -1310,6 +1310,175 @@
       "v": false,
       "source": "Fabrikant (Britse productpagina); controleer NL-etiket",
       "checked": "2026-12-16T07:38:18.037962+00:00"
+    },
+    {
+      "id": "raw4dogs-chicken",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "Chicken",
+      "k": 1660,
+      "u": "https://www.raw4dogs.nl/producten/chicken",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "raw4dogs-beef-chicken",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "Beef & Chicken",
+      "k": 1950,
+      "u": "https://www.raw4dogs.nl/producten/beef-chicken",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "raw4dogs-lamb",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "Lamb",
+      "k": 2000,
+      "u": "https://www.raw4dogs.nl/producten/lamb",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "raw4dogs-duck",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "Duck",
+      "k": 1730,
+      "u": "https://www.raw4dogs.nl/producten/duck",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "raw4dogs-fish",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "Fish Mix",
+      "k": 1830,
+      "u": "https://www.raw4dogs.nl/producten/fish-mix",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "raw4dogs-game",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "Game Mix",
+      "k": 1820,
+      "u": "https://www.raw4dogs.nl/producten/game-mix",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "raw4dogs-barf5",
+      "b": "Raw4Dogs",
+      "t": "BARF / KVV (rauw)",
+      "n": "BARF 5 Mix",
+      "k": 1920,
+      "u": "https://www.raw4dogs.nl/producten/barf-5-mix",
+      "v": false,
+      "source": "Fabrikant (metaboliseerbare energie)"
+    },
+    {
+      "id": "barfmenu-natuurlijk",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Natuurlijk!",
+      "k": 1978.9,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-natuurlijk.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-kip",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Kip",
+      "k": 1925.7,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-kip.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-lam",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Lam",
+      "k": 2078.3,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-lam.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-kalkoen",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Kalkoen",
+      "k": 1578.8,
+      "u": "https://dealer.barfmenu.nl/nl/kalkoen.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-vis",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Vis",
+      "k": 2068,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-vis-17118148.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-eend",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Eend",
+      "k": 1799.6,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-eend.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-konijn",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Konijn",
+      "k": 2199.7,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-konijn.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "barfmenu-energiek",
+      "b": "BARFmenu",
+      "t": "BARF / KVV (rauw)",
+      "n": "Energiek",
+      "k": 2230.4,
+      "u": "https://dealer.barfmenu.nl/nl/barfmenu-energiek.html",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "darf-kvv",
+      "b": "DARF",
+      "t": "BARF / KVV (rauw)",
+      "n": "KVV Classic (kip, rund, lam en geit)",
+      "k": 1840,
+      "u": "https://darf.nl/product/darf-actief",
+      "v": false,
+      "source": "Fabrikant (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
     }
   ],
   "report": [
