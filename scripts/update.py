@@ -50,6 +50,19 @@ def read_energy(soup,pattern):
     text=soup.get_text(' ',strip=True); vals={int(re.sub(r'[^0-9]','',m)) for m in pattern.findall(text)}
     return next(iter(vals)) if len(vals)==1 and 100<=next(iter(vals))<=6500 else None
 
+RAW4DOGS_ME = re.compile(r'\b(\d{2,3}(?:[.,]\d+)?)\s*ME\s*\(\s*kcal\s*/\s*100\s*g\s*\)', re.I)
+BARFMENU_ENERGY = re.compile(r'\bEnergie\s*:\s*(\d{2,3}(?:[.,]\d+)?)\s*\(\s*kcal\s*/\s*100\s*g\s*\)', re.I)
+DARF_ENERGY = re.compile(r'\bEnergie\s*kcal\s*/\s*100\s*g\s*:?\s*(\d{2,3}(?:[.,]\d+)?)\b', re.I)
+
+def read_raw_energy(soup, brand):
+    pattern = {'Raw4Dogs': RAW4DOGS_ME, 'BARFmenu': BARFMENU_ENERGY, 'DARF': DARF_ENERGY}[brand]
+    raw = soup.get_text(' ', strip=True)
+    vals = {round(float(m.replace(',', '.')) * 10, 2) for m in pattern.findall(raw)}
+    if len(vals) != 1:
+        return None
+    k = next(iter(vals))
+    return k if 100 <= k <= 6500 else None
+
 def main():
     data=json.loads(PATH.read_text()); products=data['products']; report=[]; now=datetime.now(timezone.utc).isoformat(); success=0
     def apply(p,k,allow=True):
@@ -111,6 +124,8 @@ def main():
             continue
         try:
             soup=fetch(p['u']); k=read_energy(soup,ME); explicit=k is not None
+            if k is None and p['b'] in ('Raw4Dogs','BARFmenu','DARF'):
+                k=read_raw_energy(soup,p['b']); explicit=p['b']=='Raw4Dogs' and k is not None
             if k is None and p['b']=='Farm Food': k=read_energy(soup,FARM)
             if k is None and p['b']=='Jarco': k=read_energy(soup,JARCO)
             if p['b']=='Calibra' and p.get('source','').startswith('Fabrikant (Britse'):
