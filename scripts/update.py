@@ -63,6 +63,32 @@ def read_raw_energy(soup, brand):
     k = next(iter(vals))
     return k if 100 <= k <= 6500 else None
 
+# FEDIAF (NRC 2006) predictive energy equation for prepared dog foods.
+# The result is a calculation from the declared proximate analysis, not a measured ME.
+def estimate_dog_me(analysis):
+    p, f, fibre, ash, moisture = (analysis[key] for key in ('protein','fat','fibre','ash','moisture'))
+    if not all(0 <= v <= 100 for v in (p, f, fibre, ash, moisture)) or moisture >= 100:
+        return None
+    nfe = 100 - p - f - fibre - ash - moisture
+    if nfe < 0:
+        return None
+    ge = 5.7*p + 9.4*f + 4.1*(nfe + fibre)
+    digestibility = 91.2 - 1.43 * fibre * 100 / (100 - moisture)
+    me = int((ge*digestibility/100 - 1.04*p) + 0.5) * 10
+    return me if 100 <= me <= 6500 else None
+
+def read_barf_kibble_analysis(soup):
+    raw = soup.get_text(' ', strip=True)
+    pattern = r'analytische\s+bestanddelen\s*:?\s*(.{0,400})'
+    blocks = re.findall(pattern, raw, flags=re.I|re.S)
+    values = {}
+    for key, name in (('protein','ruw eiwit'),('fat','ruw vet'),('fibre','ruwe celstof'),('ash','ruwe as'),('moisture','vocht')):
+        vals = {float(m.replace(',', '.')) for block in blocks for m in re.findall(r'\b'+name+r'\s*:?\s*(\d{1,2}(?:[.,]\d+)?)\s*%', block, flags=re.I)}
+        if len(vals) != 1:
+            return None
+        values[key] = next(iter(vals))
+    return values
+
 def main():
     data=json.loads(PATH.read_text()); products=data['products']; report=[]; now=datetime.now(timezone.utc).isoformat(); success=0
     def apply(p,k,allow=True):
@@ -73,6 +99,7 @@ def main():
         if p['k']!=k:
             report.append(f"{p['b']} – {p['n']}: {p['k']} → {k} kcal/kg."); p['k']=k
         p['checked']=now
+        return True
     ec=[p for p in products if p['b']=='Edgard & Cooper']
     try:
         rows=list(ec_rows(fetch(ec[0]['u']))); keys=[(t,norm(n)) for t,n,k in rows]
@@ -124,6 +151,24 @@ def main():
             continue
         try:
             soup=fetch(p['u']); k=read_energy(soup,ME); explicit=k is not None
+            if p['id'] in ('barfmenu-brok-natuurlijk','barfmenu-brok-deluxe'):
+                if explicit:
+                    if apply(p,k):
+                        p['estimated']=False
+                        p['source']='Fabrikant (metaboliseerbare energie)'
+                        success+=1
+                elif p.get('estimated'):
+                    analysis=read_barf_kibble_analysis(soup)
+                    if analysis is None: raise ValueError('Geen eenduidige volledige analytische samenstelling')
+                    k=estimate_dog_me(analysis)
+                    if k is None: raise ValueError('Ongeldige analytische samenstelling voor ME-schatting')
+                    if apply(p,k):
+                        p['analysis']=analysis
+                        report.append(p['b']+' – '+p['n']+': ME geschat volgens FEDIAF uit fabrikantgegevens.')
+                        success+=1
+                else:
+                    report.append(p['b']+' – '+p['n']+': bevestigde ME niet teruggevonden; oude waarde behouden.')
+                continue
             if k is None and p['b'] in ('Raw4Dogs','BARFmenu','DARF'):
                 k=read_raw_energy(soup,p['b']); explicit=p['b']=='Raw4Dogs' and k is not None
             if k is None and p['b']=='Farm Food': k=read_energy(soup,FARM)
