@@ -1495,6 +1495,42 @@
       "source": "Fabrikant (energie; ME niet bevestigd)",
       "meUnconfirmed": true,
       "checked": "2026-12-16T21:45:37.805048+00:00"
+    },
+    {
+      "id": "barfmenu-brok-natuurlijk",
+      "b": "BARFmenu",
+      "t": "Koudgeperste brokken",
+      "n": "Brok NATUURLIJK! geperst (kip & rund)",
+      "k": 3540,
+      "u": "https://dealer.barfmenu.nl/nl/brok-natuurlijk-geperst.html",
+      "v": false,
+      "source": "Fabrikant (analyse; ME geschat met FEDIAF)",
+      "estimated": true,
+      "analysis": {
+        "protein": 23.2,
+        "fat": 12,
+        "fibre": 3.5,
+        "ash": 7,
+        "moisture": 10
+      }
+    },
+    {
+      "id": "barfmenu-brok-deluxe",
+      "b": "BARFmenu",
+      "t": "Koudgeperste brokken",
+      "n": "Brok DeLUXE Premium geperst (zalm, paard, kalkoen & lam)",
+      "k": 3460,
+      "u": "https://dealer.barfmenu.nl/nl/brok-deluxe-premium-geperst.html",
+      "v": false,
+      "source": "Fabrikant (analyse; ME geschat met FEDIAF)",
+      "estimated": true,
+      "analysis": {
+        "protein": 25,
+        "fat": 11,
+        "fibre": 3.9,
+        "ash": 7.2,
+        "moisture": 10
+      }
     }
   ],
   "report": [
