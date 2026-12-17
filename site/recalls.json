@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "checked": null,
+  "brands": [
+    "Edgard & Cooper",
+    "Royal Canin",
+    "Hill’s",
+    "Prins",
+    "Renske",
+    "Farm Food",
+    "YDOLO",
+    "Purina Pro Plan",
+    "Eukanuba",
+    "Pedigree",
+    "VITALstyle",
+    "Wellness CORE",
+    "Orijen",
+    "Acana",
+    "Carnilove",
+    "Riverwood",
+    "Jarco",
+    "Profine",
+    "Natural Fresh Meat",
+    "Opti Life",
+    "Calibra",
+    "Raw4Dogs",
+    "BARFmenu",
+    "DARF",
+    "KIVO"
+  ],
+  "sources": [],
+  "alerts": [
+    {
+      "id": "kivo-2026-260921",
+      "brands": [
+        "KIVO"
+      ],
+      "title": "KIVO Rund & Kip Compleet – terugroepactie",
+      "source": "KIVO Petfood",
+      "url": "https://kivopetfood.nl/",
+      "firstSeen": "2026-12-17",
+      "published": "2026-12-11",
+      "confirmed": true,
+      "details": "Rund & Kip Compleet (250 g en 500 g), batch/lot 260921, THT 21-09-2027. Mogelijke salmonella. Voer deze batch niet en breng hem terug naar het verkooppunt."
+    }
+  ]
+}
