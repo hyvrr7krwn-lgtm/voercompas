@@ -1,0 +1,34 @@
+{
+  "brands": {
+    "Edgard & Cooper": "https://www.edgardcooper.com/nl/",
+    "Royal Canin": "https://www.royalcanin.com/nl",
+    "Hill’s": "https://www.hillspet.nl/",
+    "Prins": "https://www.prinspetfoods.nl/",
+    "Renske": "https://www.renske.com/",
+    "Farm Food": "https://www.farmfood.nl/",
+    "YDOLO": "https://ydolo.eu/nl/",
+    "Purina Pro Plan": "https://www.purina.nl/",
+    "Eukanuba": "https://www.eukanuba.eu/nl-nl",
+    "Pedigree": "https://www.pedigree.nl/",
+    "VITALstyle": "https://www.vitalstyle.nl/",
+    "Wellness CORE": "https://wellnesscore.eu/nl-nl/",
+    "Orijen": "https://emea.orijenpetfoods.com/nl-NL/",
+    "Acana": "https://emea.acana.com/en/",
+    "Carnilove": "https://carnilove.com/",
+    "Riverwood": "https://www.riverwoodpetfood.com/",
+    "Jarco": "https://jarco.nl/",
+    "Profine": "https://profinepetfood.com/",
+    "Natural Fresh Meat": "https://www.petsplace.nl/natural-fresh-meat",
+    "Opti Life": "https://www.versele.com/en/nl/opti-life",
+    "Calibra": "https://calibra.pet/",
+    "Raw4Dogs": "https://www.raw4dogs.nl/",
+    "BARFmenu": "https://tinlo.nl/",
+    "DARF": "https://darf.nl/",
+    "KIVO": "https://kivopetfood.nl/"
+  },
+  "authorities": {
+    "NVWA – recente meldingen": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen",
+    "NVWA – overzicht": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht",
+    "FAVV België": "https://favv-afsca.be/nl/producten"
+  }
+}
