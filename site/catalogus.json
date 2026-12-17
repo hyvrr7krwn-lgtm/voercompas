@@ -1508,10 +1508,10 @@
       "estimated": true,
       "analysis": {
         "protein": 23.2,
-        "fat": 12.0,
+        "fat": 12,
         "fibre": 3.5,
-        "ash": 7.0,
-        "moisture": 10.0
+        "ash": 7,
+        "moisture": 10
       },
       "checked": "2026-12-17T05:58:42.938302+00:00"
     },
@@ -1526,13 +1526,333 @@
       "source": "Fabrikant (analyse; ME geschat met FEDIAF)",
       "estimated": true,
       "analysis": {
-        "protein": 25.0,
-        "fat": 11.0,
+        "protein": 25,
+        "fat": 11,
         "fibre": 3.9,
         "ash": 7.2,
-        "moisture": 10.0
+        "moisture": 10
       },
       "checked": "2026-12-17T05:58:42.938302+00:00"
+    },
+    {
+      "id": "kivo-pressed-allround",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Kip & Rijst – Allround Fit",
+      "k": 3520,
+      "u": "https://www.petgamma.com/p/kivo-kip-en-rijst-allround-fit-glutenvrij-4-kg",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-chicken",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Verse Kip glutenvrij",
+      "k": 3670,
+      "u": "https://www.achazz.com/nl-nl/products/kivo-petfood-hondenbrokken-verse-kip-14kg-koudgeperst-glutenvrij",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-duck",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Verse Eend graanvrij",
+      "k": 3316,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Verse-Eend-Graanvrij-geperst",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-salmon",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Verse Zalm graanvrij",
+      "k": 3765,
+      "u": "https://www.hondensnackie.nl/product/kivo-verse-zalm/",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-lamb",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Verse Lam graanvrij",
+      "k": 3710,
+      "u": "https://www.kivobezorgservice.nl/a-52913668/droogvoeding-voor-de-hond/kivo-verse-lam-graanvrij-geperst-14kg/",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-senior",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Lam & Rijst – Senior/Light (3555 kcal/kg)",
+      "k": 3555,
+      "u": "https://www.petsplace.nl/kivo-geperst-glutenvrij-senior-hondenbrokken-8718858302062-pps",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)",
+      "labelNote": "Er is ook een receptuur met 3300 kcal/kg gevonden. Controleer de energie op jouw zak en voeg indien nodig je eigen etiketwaarde toe."
+    },
+    {
+      "id": "kivo-pressed-mini",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Kalkoen & Rijst – Mini Adult",
+      "k": 3690,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Mini-Adult-geperst-Kalkoen-Rijst",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-energy",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Kip & Rund – Junior/Energy (ook actieve volwassen honden)",
+      "k": 3630,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Kip-Rund-geperst-Junior/Energy",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-pressed-picky",
+      "b": "KIVO",
+      "t": "Koudgeperste brokken",
+      "n": "Kip & Pens – Moeilijke Eter",
+      "k": 3500,
+      "u": "https://webshop.fun4dogs.nl/product/kivo-kip-pens-glutenvrij/",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-kibble-plus",
+      "b": "KIVO",
+      "t": "Brokken",
+      "n": "Plus Premium (krokant)",
+      "k": 3720,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Plus-Premium-ge%C3%ABxtrudeerd",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-kibble-energy",
+      "b": "KIVO",
+      "t": "Brokken",
+      "n": "High Energy Premium (krokant)",
+      "k": 4010,
+      "u": "https://www.kivobezorgservice.nl/Kivo-High-Energy-Premium-ge%C3%ABxtrudeerd-15kg",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-kibble-lamb",
+      "b": "KIVO",
+      "t": "Brokken",
+      "n": "Lam & Rijst Premium (krokant)",
+      "k": 3600,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Lam-Rijst-Premium-ge%C3%ABxtrudeerd-15kg",
+      "v": false,
+      "source": "Verkooppunt (ME; controleer etiket)"
+    },
+    {
+      "id": "kivo-steamed-chicken",
+      "b": "KIVO",
+      "t": "Gestoomd",
+      "n": "Gestoomde Kip",
+      "k": 1930,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Gestoomde-Kip",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-steamed-chicken-salmon",
+      "b": "KIVO",
+      "t": "Gestoomd",
+      "n": "Gestoomde Kip & Zalm",
+      "k": 1980,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Gestoomde-Kip-Zalm",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-steamed-beef-chicken",
+      "b": "KIVO",
+      "t": "Gestoomd",
+      "n": "Gestoomde Rund & Kip",
+      "k": 1850,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Gestoomde-Rund-Kip",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-steamed-lamb",
+      "b": "KIVO",
+      "t": "Gestoomd",
+      "n": "Gestoomde Lam",
+      "k": 1560,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Gestoomde-Lam",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-steamed-beef",
+      "b": "KIVO",
+      "t": "Gestoomd",
+      "n": "Gestoomde Rund",
+      "k": 1540,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Gestoomde-Rund",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-steamed-duck",
+      "b": "KIVO",
+      "t": "Gestoomd",
+      "n": "Gestoomde Eend",
+      "k": 2100,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Gestoomde-Eend",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-chicken",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Kip Compleet",
+      "k": 2000,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Kip-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-beef",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Rund Compleet",
+      "k": 2000,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Rund-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-rund-kip",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Rund & Kip Compleet (worst; controleer batch)",
+      "k": 1810,
+      "u": "https://www.kvvwebwinkel.nl/a-48751730/kivo/kivo-rund-kip-compleet/",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-rund-kip-porties",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Rund & Kip Compleet Portie (blokjes)",
+      "k": 2030,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Rund-Kip-Compleet-Portie",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-duck",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Eend Compleet (worst/porties)",
+      "k": 2380,
+      "u": "https://www.kivobezorgservice.nl/a-48617407/vers-vlees-voor-de-hond/kivo-eend-compleet/",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-turkey",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Kalkoen Compleet (worst/porties)",
+      "k": 1650,
+      "u": "https://www.kivobezorgservice.nl/a-60286035/vers-vlees-voor-de-hond/kivo-kalkoen-compleet/",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-lamb",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Lam Compleet",
+      "k": 2660,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Lam-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-beef-duck",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Rund & Eend Compleet",
+      "k": 1890,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Rund-Eend-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-chicken-fish",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Kip & Vis Compleet",
+      "k": 2170,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Kip-Vis-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-five",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "5 Diersoorten Compleet",
+      "k": 2410,
+      "u": "https://www.kivobezorgservice.nl/Kivo-5-Diersoorten-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-horse-rabbit",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Paard & Konijn Compleet",
+      "k": 1240,
+      "u": "https://www.kivobezorgservice.nl/a-48617427/vers-vlees-voor-de-hond/kivo-paard-konijn-compleet/",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true
+    },
+    {
+      "id": "kivo-raw-deer-goat",
+      "b": "KIVO",
+      "t": "BARF / KVV (rauw)",
+      "n": "Hert & Geit Compleet (worst/porties)",
+      "k": 1670,
+      "u": "https://www.kivobezorgservice.nl/Kivo-Hert-Geit-Compleet",
+      "v": false,
+      "source": "Verkooppunt (energie; ME niet bevestigd)",
+      "meUnconfirmed": true,
+      "labelNote": "Controleer zorgvuldig op eventuele restanten van munitie in wildvlees vóór gebruik, zoals de fabrikant vermeldt."
     }
   ],
   "report": [
@@ -1568,7 +1888,8 @@
     "Opti Life – Adult Digestion Medium & Maxi (geschatte ME): externe bron; etiketcontrole nodig, oude waarde behouden.",
     "BARFmenu – Brok NATUURLIJK! geperst (kip & rund): ME geschat volgens FEDIAF uit fabrikantgegevens.",
     "BARFmenu – Brok DeLUXE Premium geperst (zalm, paard, kalkoen & lam): ME geschat volgens FEDIAF uit fabrikantgegevens.",
-    "Andere Farm Food productlinks gevonden (mogelijk snacks/aanvullend voer; handmatige controle): https://www.farmfood.nl/product/farm-food-dental-munchie-heart-rice, https://www.farmfood.nl/product/farm-food-dental-munchie-sunflower-oil-rice, https://www.farmfood.nl/product/farm-food-dental-munchie-tripe-rice, https://www.farmfood.nl/product/farm-food-dental-twist, https://www.farmfood.nl/product/farm-food-easy-antlers, https://www.farmfood.nl/product/farm-food-freezies-beef-liver, https://www.farmfood.nl/product/farm-food-freezies-salmon, https://www.farmfood.nl/product/farm-food-freezies-turkey, https://www.farmfood.nl/product/farm-food-no-1, https://www.farmfood.nl/product/farm-food-original-antlers, https://www.farmfood.nl/product/farm-food-pens-enkelvoudig-diepvries, https://www.farmfood.nl/product/farm-food-rawhide-dental-bone, https://www.farmfood.nl/product/farm-food-rawhide-dental-braided-donut, https://www.farmfood.nl/product/farm-food-rawhide-dental-braided-stick, https://www.farmfood.nl/product/farm-food-rawhide-dental-chips, https://www.farmfood.nl/product/farm-food-rawhide-dental-donut, https://www.farmfood.nl/product/farm-food-rawhide-dental-impressed, https://www.farmfood.nl/product/farm-food-rawhide-dental-roll, https://www.farmfood.nl/product/farm-food-trainers"
+    "Andere Farm Food productlinks gevonden (mogelijk snacks/aanvullend voer; handmatige controle): https://www.farmfood.nl/product/farm-food-dental-munchie-heart-rice, https://www.farmfood.nl/product/farm-food-dental-munchie-sunflower-oil-rice, https://www.farmfood.nl/product/farm-food-dental-munchie-tripe-rice, https://www.farmfood.nl/product/farm-food-dental-twist, https://www.farmfood.nl/product/farm-food-easy-antlers, https://www.farmfood.nl/product/farm-food-freezies-beef-liver, https://www.farmfood.nl/product/farm-food-freezies-salmon, https://www.farmfood.nl/product/farm-food-freezies-turkey, https://www.farmfood.nl/product/farm-food-no-1, https://www.farmfood.nl/product/farm-food-original-antlers, https://www.farmfood.nl/product/farm-food-pens-enkelvoudig-diepvries, https://www.farmfood.nl/product/farm-food-rawhide-dental-bone, https://www.farmfood.nl/product/farm-food-rawhide-dental-braided-donut, https://www.farmfood.nl/product/farm-food-rawhide-dental-braided-stick, https://www.farmfood.nl/product/farm-food-rawhide-dental-chips, https://www.farmfood.nl/product/farm-food-rawhide-dental-donut, https://www.farmfood.nl/product/farm-food-rawhide-dental-impressed, https://www.farmfood.nl/product/farm-food-rawhide-dental-roll, https://www.farmfood.nl/product/farm-food-trainers",
+    "KIVO: 30 varianten handmatig toegevoegd met energiegegevens van verkooppunten; energiewaarden niet automatisch aangepast zonder etiketcontrole. Zie productwaarschuwingen."
   ],
   "successful_checks": 85
 }
