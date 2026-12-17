@@ -1,34 +1,259 @@
 {
   "schema": 1,
-  "checked": null,
+  "checked": "2026-12-17T17:39:47.663918+00:00",
   "brands": [
-    "Edgard & Cooper",
-    "Royal Canin",
-    "Hill’s",
-    "Prins",
-    "Renske",
-    "Farm Food",
-    "YDOLO",
-    "Purina Pro Plan",
-    "Eukanuba",
-    "Pedigree",
-    "VITALstyle",
-    "Wellness CORE",
-    "Orijen",
     "Acana",
+    "BARFmenu",
+    "Calibra",
     "Carnilove",
-    "Riverwood",
+    "DARF",
+    "Edgard & Cooper",
+    "Eukanuba",
+    "Farm Food",
+    "Hill’s",
     "Jarco",
-    "Profine",
+    "KIVO",
     "Natural Fresh Meat",
     "Opti Life",
-    "Calibra",
+    "Orijen",
+    "Pedigree",
+    "Prins",
+    "Profine",
+    "Purina Pro Plan",
     "Raw4Dogs",
-    "BARFmenu",
-    "DARF",
-    "KIVO"
+    "Renske",
+    "Riverwood",
+    "Royal Canin",
+    "VITALstyle",
+    "Wellness CORE",
+    "YDOLO"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "NVWA – recente meldingen",
+      "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen",
+      "brand": null,
+      "state": "limited",
+      "pages": 9,
+      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
+    },
+    {
+      "name": "NVWA – overzicht",
+      "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht",
+      "brand": null,
+      "state": "limited",
+      "pages": 3,
+      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
+    },
+    {
+      "name": "FAVV België",
+      "url": "https://favv-afsca.be/nl/producten",
+      "brand": null,
+      "state": "limited",
+      "pages": 11,
+      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
+    },
+    {
+      "name": "Acana",
+      "url": "https://emea.acana.com/en/",
+      "brand": "Acana",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "BARFmenu",
+      "url": "https://tinlo.nl/",
+      "brand": "BARFmenu",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Calibra",
+      "url": "https://calibra.pet/",
+      "brand": "Calibra",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Carnilove",
+      "url": "https://carnilove.com/",
+      "brand": "Carnilove",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "DARF",
+      "url": "https://darf.nl/",
+      "brand": "DARF",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Edgard & Cooper",
+      "url": "https://www.edgardcooper.com/nl/",
+      "brand": "Edgard & Cooper",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Eukanuba",
+      "url": "https://www.eukanuba.eu/nl-nl",
+      "brand": "Eukanuba",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Farm Food",
+      "url": "https://www.farmfood.nl/",
+      "brand": "Farm Food",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Hill’s",
+      "url": "https://www.hillspet.nl/",
+      "brand": "Hill’s",
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: 403 Client Error: Forbidden for url: https://www.hillspet.nl/robots.txt"
+    },
+    {
+      "name": "Jarco",
+      "url": "https://jarco.nl/",
+      "brand": "Jarco",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "KIVO",
+      "url": "https://kivopetfood.nl/",
+      "brand": "KIVO",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Natural Fresh Meat",
+      "url": "https://www.petsplace.nl/natural-fresh-meat",
+      "brand": "Natural Fresh Meat",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Opti Life",
+      "url": "https://www.versele.com/en/nl/opti-life",
+      "brand": "Opti Life",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Orijen",
+      "url": "https://emea.orijenpetfoods.com/nl-NL/",
+      "brand": "Orijen",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Pedigree",
+      "url": "https://www.pedigree.nl/",
+      "brand": "Pedigree",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Prins",
+      "url": "https://www.prinspetfoods.nl/",
+      "brand": "Prins",
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: 403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt"
+    },
+    {
+      "name": "Profine",
+      "url": "https://profinepetfood.com/",
+      "brand": "Profine",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Purina Pro Plan",
+      "url": "https://www.purina.nl/",
+      "brand": "Purina Pro Plan",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Raw4Dogs",
+      "url": "https://www.raw4dogs.nl/",
+      "brand": "Raw4Dogs",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Renske",
+      "url": "https://www.renske.com/",
+      "brand": "Renske",
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: Geen bruikbare paginainhoud"
+    },
+    {
+      "name": "Riverwood",
+      "url": "https://www.riverwoodpetfood.com/",
+      "brand": "Riverwood",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Royal Canin",
+      "url": "https://www.royalcanin.com/nl",
+      "brand": "Royal Canin",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "VITALstyle",
+      "url": "https://www.vitalstyle.nl/",
+      "brand": "VITALstyle",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "Wellness CORE",
+      "url": "https://wellnesscore.eu/nl-nl/",
+      "brand": "Wellness CORE",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    },
+    {
+      "name": "YDOLO",
+      "url": "https://ydolo.eu/nl/",
+      "brand": "YDOLO",
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+    }
+  ],
   "alerts": [
     {
       "id": "kivo-2026-260921",
