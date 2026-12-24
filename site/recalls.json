@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-23T06:04:56.176140+00:00",
+  "checked": "2026-12-24T06:07:07.555437+00:00",
   "brands": [
     "Acana",
     "BARFmenu",
@@ -105,9 +105,9 @@
       "name": "Eukanuba",
       "url": "https://www.eukanuba.eu/nl-nl",
       "brand": "Eukanuba",
-      "state": "ok",
-      "pages": 1,
-      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: HTTPSConnectionPool(host='www.eukanuba.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConne"
     },
     {
       "name": "Farm Food",
@@ -153,9 +153,9 @@
       "name": "Opti Life",
       "url": "https://www.versele.com/en/nl/opti-life",
       "brand": "Opti Life",
-      "state": "ok",
-      "pages": 1,
-      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: HTTPSConnectionPool(host='www.versele.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConne"
     },
     {
       "name": "Orijen",
