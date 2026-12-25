@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T06:07:07.555437+00:00",
+  "checked": "2026-12-25T06:09:47.151863+00:00",
   "brands": [
     "Acana",
     "BARFmenu",
@@ -50,7 +50,7 @@
       "url": "https://favv-afsca.be/nl/producten",
       "brand": null,
       "state": "limited",
-      "pages": 12,
+      "pages": 10,
       "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
     },
     {
@@ -105,9 +105,9 @@
       "name": "Eukanuba",
       "url": "https://www.eukanuba.eu/nl-nl",
       "brand": "Eukanuba",
-      "state": "failed",
-      "pages": 0,
-      "note": "Bron niet uitleesbaar: HTTPSConnectionPool(host='www.eukanuba.eu', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConne"
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
     },
     {
       "name": "Farm Food",
@@ -153,9 +153,9 @@
       "name": "Opti Life",
       "url": "https://www.versele.com/en/nl/opti-life",
       "brand": "Opti Life",
-      "state": "failed",
-      "pages": 0,
-      "note": "Bron niet uitleesbaar: HTTPSConnectionPool(host='www.versele.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConne"
+      "state": "ok",
+      "pages": 1,
+      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
     },
     {
       "name": "Orijen",
