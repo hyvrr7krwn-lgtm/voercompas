@@ -2,9 +2,25 @@
   "brands": {
     "Edgard & Cooper": "https://www.edgardcooper.com/nl/",
     "Royal Canin": "https://www.royalcanin.com/nl",
-    "Hill’s": "https://www.hillspet.nl/",
-    "Prins": "https://www.prinspetfoods.nl/",
-    "Renske": "https://www.renske.com/",
+    "Hill’s": {
+      "url": "https://www.hillspet.nl/",
+      "note": "Nederlandse fabrikant; toegang via robots.txt kan per run wisselen. Alleen de bereikbare openbare pagina’s, geen volledig register.",
+      "always_limited": true
+    },
+    "Prins": {
+      "url": "https://www.prinspetfoods.nl/nl_NL/actueel",
+      "additional": [
+        "https://www.prinspetfoods.nl/nl_NL/"
+      ],
+      "note": "Actueel en Nederlandse homepage; geen volledig register."
+    },
+    "Renske": {
+      "url": "https://www.renske.com/nl/",
+      "additional": [
+        "https://www.renske.com/nl/kennisbank"
+      ],
+      "note": "Nederlandse homepage en kennisbank; geen volledig register."
+    },
     "Farm Food": "https://www.farmfood.nl/",
     "YDOLO": "https://ydolo.eu/nl/",
     "Purina Pro Plan": "https://www.purina.nl/",
@@ -29,6 +45,29 @@
   "authorities": {
     "NVWA – recente meldingen": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen",
     "NVWA – overzicht": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht",
-    "FAVV België": "https://favv-afsca.be/nl/producten"
+    "FAVV België": {
+      "url": "https://favv-afsca.be/nl/producten",
+      "kind": "favv",
+      "max_pages": 3
+    },
+    "NVWA – sitemap (steekproef)": {
+      "url": "https://www.nvwa.nl/sitemap.xml",
+      "kind": "sitemap",
+      "max_pages": 8,
+      "lookback_days": 90
+    },
+    "FSA Verenigd Koninkrijk": {
+      "url": "https://data.food.gov.uk/food-alerts/id.json",
+      "kind": "fsa",
+      "max_pages": 4,
+      "lookback_days": 90,
+      "territory": "Verenigd Koninkrijk"
+    },
+    "RappelConso Frankrijk": {
+      "url": "https://rappel.conso.gouv.fr/rss?categorie=0104",
+      "kind": "rappelconso",
+      "lookback_days": 90,
+      "territory": "Frankrijk"
+    }
   }
 }
