@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-26T05:57:46.077825+00:00",
+  "checked": "2026-12-26T07:53:19.779728+00:00",
   "brands": [
     "Acana",
     "BARFmenu",
@@ -34,24 +34,48 @@
       "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen",
       "brand": null,
       "state": "limited",
-      "pages": 9,
-      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
+      "pages": 7,
+      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar. 2 vervolgpagina’s niet uitleesbaar."
     },
     {
       "name": "NVWA – overzicht",
       "url": "https://www.nvwa.nl/actueel/veiligheidswaarschuwingen/overzicht",
       "brand": null,
       "state": "limited",
-      "pages": 3,
-      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
+      "pages": 2,
+      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar. 1 vervolgpagina’s niet uitleesbaar."
     },
     {
       "name": "FAVV België",
       "url": "https://favv-afsca.be/nl/producten",
       "brand": null,
       "state": "limited",
-      "pages": 10,
-      "note": "Alleen de online uitleesbare meldingen; volledig overzicht mogelijk niet beschikbaar."
+      "pages": 3,
+      "note": "FAVV-productlijst: maximaal 3 recente overzichtspagina’s; alleen relevante details. Limiet bereikt."
+    },
+    {
+      "name": "NVWA – sitemap (steekproef)",
+      "url": "https://www.nvwa.nl/sitemap.xml",
+      "brand": null,
+      "state": "limited",
+      "pages": 9,
+      "note": "Steekproef van 8 van 77 deelsitemaps; laatste 90 dagen; alleen herkenbare URL’s. 0 deelsitemaps en 0 details mislukt."
+    },
+    {
+      "name": "FSA Verenigd Koninkrijk",
+      "url": "https://data.food.gov.uk/food-alerts/id.json",
+      "brand": null,
+      "state": "limited",
+      "pages": 2,
+      "note": "Officiële Britse API; aanmaakdatum laatste 90 dagen; geen bewijs van Nederlandse/Belgische distributie."
+    },
+    {
+      "name": "RappelConso Frankrijk",
+      "url": "https://rappel.conso.gouv.fr/rss?categorie=0104",
+      "brand": null,
+      "state": "limited",
+      "pages": 1,
+      "note": "Officiële Franse RSS voor huisdiervoeding: 20 feeditems; laatste 90 dagen. Feedvenster beperkt, geen bewijs van Nederlandse/Belgische distributie."
     },
     {
       "name": "Acana",
@@ -175,11 +199,11 @@
     },
     {
       "name": "Prins",
-      "url": "https://www.prinspetfoods.nl/",
+      "url": "https://www.prinspetfoods.nl/nl_NL/actueel",
       "brand": "Prins",
       "state": "failed",
       "pages": 0,
-      "note": "Bron niet uitleesbaar: 403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt"
+      "note": "Bron niet uitleesbaar: 403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt; 403 Client Error: Forbidden for url: https://www.prinspetfoods.nl/robots.txt"
     },
     {
       "name": "Profine",
@@ -207,11 +231,11 @@
     },
     {
       "name": "Renske",
-      "url": "https://www.renske.com/",
+      "url": "https://www.renske.com/nl/",
       "brand": "Renske",
-      "state": "failed",
-      "pages": 0,
-      "note": "Bron niet uitleesbaar: Geen bruikbare paginainhoud"
+      "state": "limited",
+      "pages": 2,
+      "note": "Nederlandse homepage en kennisbank; geen volledig register."
     },
     {
       "name": "Riverwood",
