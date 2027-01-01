@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-31T06:10:35.582903+00:00",
+  "checked": "2027-01-01T06:14:12.882519+00:00",
   "brands": [
     "Acana",
     "BARFmenu",
@@ -89,9 +89,9 @@
       "name": "BARFmenu",
       "url": "https://tinlo.nl/",
       "brand": "BARFmenu",
-      "state": "ok",
-      "pages": 1,
-      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: robots.txt geen geldige tekst"
     },
     {
       "name": "Calibra",
@@ -169,9 +169,9 @@
       "name": "Natural Fresh Meat",
       "url": "https://www.petsplace.nl/natural-fresh-meat",
       "brand": "Natural Fresh Meat",
-      "state": "ok",
-      "pages": 1,
-      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: 403 Client Error: Forbidden for url: https://www.petsplace.nl/robots.txt"
     },
     {
       "name": "Opti Life",
@@ -273,9 +273,9 @@
       "name": "YDOLO",
       "url": "https://ydolo.eu/nl/",
       "brand": "YDOLO",
-      "state": "ok",
-      "pages": 1,
-      "note": "Openbare pagina’s bekeken; niet alle mogelijke meldingen zijn gegarandeerd zichtbaar."
+      "state": "failed",
+      "pages": 0,
+      "note": "Bron niet uitleesbaar: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   ],
   "alerts": [
